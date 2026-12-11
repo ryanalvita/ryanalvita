@@ -10,4 +10,4 @@ Explore some of my personal projects on my website: [https://ryanalvita.com](htt
 
 Connect with me on:
 - **LinkedIn:** [ryanalvita](https://www.linkedin.com/in/ryanalvita/) 🔗
-- **Email:** [ryanalvita@yahoo.com](mailto:ryanalvita@yahoo.com) ✉️
+- **Email:** [ryanalvita@gmail.com](mailto:ryanalvita@gmail.com) ✉️
